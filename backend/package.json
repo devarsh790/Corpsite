@@ -1,0 +1,42 @@
+{
+  "name": "corpsite-backend",
+  "version": "1.0.0",
+  "description": "NodeJS backend for corporation site",
+  "homepage": "https://github.com/AhmadAmin5/CorpSite-Backend#readme",
+  "bugs": {
+    "url": "https://github.com/AhmadAmin5/CorpSite-Backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AhmadAmin5/CorpSite-Backend.git"
+  },
+  "license": "ISC",
+  "author": "M Ahmad Amin",
+  "type": "module",
+  "main": "./src/index.js",
+  "scripts": {
+    "dev": "nodemon ./src/index.js",
+    "start": "node ./src/index.js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "prettier": "^3.8.1"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "chalk": "^5.6.2",
+    "cloudinary": "^2.9.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.5",
+    "multer": "^2.0.2",
+    "streamifier": "^0.1.1",
+    "validator": "^13.15.26"
+  }
+}
